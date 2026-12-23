@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>From 19 to 1 in four steps</title>
+  <rect x="8" y="8" width="384" height="384" rx="36" fill="#131b39"/>
+  <g stroke="#a8b8f4" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M75 77v27m-6-6 6 6 6-6M75 149v27m-6-6 6 6 6-6M75 221v27m-6-6 6 6 6-6M75 293v27m-6-6 6 6 6-6"/>
+  </g>
+  <g fill="#c9d3ff">
+    <rect x="37" y="33" width="76" height="46" rx="14"/>
+    <rect x="37" y="105" width="76" height="46" rx="14"/>
+    <rect x="37" y="177" width="76" height="46" rx="14"/>
+    <rect x="37" y="249" width="76" height="46" rx="14"/>
+    <rect x="37" y="321" width="76" height="46" rx="14" fill="#72edd1"/>
+  </g>
+  <g font-family="monospace" font-size="28" fill="#111b38" text-anchor="middle" font-weight="bold">
+    <text x="75" y="66">19</text>
+    <text x="75" y="138">82</text>
+    <text x="75" y="210">68</text>
+    <text x="75" y="282">100</text>
+    <text x="75" y="354">1</text>
+  </g>
+  <g font-family="sans-serif" font-size="26" fill="#f7f9ff">
+    <text x="146" y="65">1² + 9²</text>
+    <text x="146" y="137">8² + 2²</text>
+    <text x="146" y="209">6² + 8²</text>
+    <text x="146" y="281">1² + 0² + 0²</text>
+    <text x="146" y="353" fill="#72edd1">Stop at 1</text>
+  </g>
+</svg>
